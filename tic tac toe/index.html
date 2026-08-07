@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic-Tac-Toe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="card" id="card">
+      <div class="header">
+        <h1>Tic-Tac-Toe</h1>
+        <p>Two players or challenge the AI</p>
+      </div>
+
+      <div class="mode-toggle" id="modeToggle">
+        <button data-mode="pvp" class="active">Player vs Player</button>
+        <button data-mode="ai">Player vs AI</button>
+      </div>
+
+      <div class="turn-indicator x" id="turnIndicator">
+        <span class="mark">X</span>'s turn
+      </div>
+
+      <div class="board" id="board"></div>
+
+      <div class="scoreboard">
+        <div class="score x"><div class="label">X WINS</div><div class="value" id="scoreX">0</div></div>
+        <div class="score draw"><div class="label">DRAWS</div><div class="value" id="scoreDraw">0</div></div>
+        <div class="score o"><div class="label">O WINS</div><div class="value" id="scoreO">0</div></div>
+      </div>
+
+      <div class="actions">
+        <button class="primary" id="restartBtn">Restart</button>
+        <button id="resetScoreBtn">Reset Score</button>
+      </div>
+
+      <div class="banner" id="banner">
+        <div class="banner-inner">
+          <h2 id="bannerTitle">X wins!</h2>
+          <p id="bannerSubtitle">Tap below to play again</p>
+          <button id="bannerBtn">Play Again</button>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
